@@ -1,0 +1,15 @@
+name = "lippeburgtheater"
+compatibility_date = "2024-08-01"
+
+# Wichtig für Pages:
+pages_build_output_dir = "dist"
+
+# Bindings
+[[d1_databases]]
+binding = "DB"
+database_name = "lippeburgtheater"
+database_id = "fc740c93-fd37-464a-af4f-c3c3c44ed5ed" 
+
+[[r2_buckets]]
+binding = "IMAGES"
+bucket_name = "lippeburgtheater-images"
